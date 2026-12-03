@@ -4,7 +4,7 @@ spack:
   include:
 
   - git: https://github.com/art-framework-suite/art-release-configs
-    branch: main
+    commit: 88f9bda3aa0ca399e1b1d7f88ba2759a0da27282
     paths:
     - included_yaml/packages-art.yaml
     - included_yaml/specs-art.yaml
@@ -23,7 +23,7 @@ spack:
     - included_yaml/nusofthep-specs.yaml
 
   - git: https://github.com/fnal-fife/fife-release-configs
-    branch: main
+    commit: f2356b68e99ed4aaa7c854a7a94e1a93a27f459d
     paths:
     - included_yaml/fife_packages.yaml
     - included_yaml/fife_specs.yaml
@@ -84,6 +84,7 @@ spack:
         r-m-dd-config: 4
         systemticstools: 4
         nusystematics: 4
+        cetmodules: 2
   view: false
   packages:
     all:
