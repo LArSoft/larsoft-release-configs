@@ -4,7 +4,7 @@ spack:
   include:
 
   - git: https://github.com/art-framework-suite/art-release-configs
-    commit: 88f9bda3aa0ca399e1b1d7f88ba2759a0da27282
+    commit: 5a8148e99f55b7f72d5499603c3b646f5d8c24da
     paths:
     - included_yaml/packages-art.yaml
     - included_yaml/specs-art.yaml
