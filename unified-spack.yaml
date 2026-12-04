@@ -1,4 +1,9 @@
 spack:
+  repos:
+    wirecell:
+      git: https://github.com/gartung/wire-cell-spack
+      branch: master
+
   config:
     deprecated: true
   include:
