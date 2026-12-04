@@ -13,52 +13,52 @@ packages:
     - '@11.00.00'
   lardata:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   lardataalg:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   lardataobj:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   lareventdisplay:
     require:
     - '@11.00.00'
   larevt:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   larexamples:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   larg4:
     require:
-    - '@11.00.00'
+    - '@11.01.00'
   larpandora:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   larpandoracontent:
     require:
-    - '@05.10.00'
+    - '@05.10.01'
   larreco:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   larrecodnn:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   larsim:
     require:
-    - '@11.00.00'
+    - '@11.01.00'
   larsimdnn:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   larsimrad:
     require:
-    - '@11.00.00'
+    - '@11.00.01'
   larsoft:
     require:
-    - '@11.00.00'
+    - '@11.01.00'
   larwirecell:
     require:
-    - '@11.00.00'
+    - '@11.01.00'
   larvecutils:
     require:
     - '@09.04.04'
@@ -83,7 +83,7 @@ packages:
     - '@2.1.0'
   wire-cell-toolkit:
     require:
-    - '@0.37.1'
+    - '@0.38.3'
   grpc:
     require:
     - '@:1.50.0'
