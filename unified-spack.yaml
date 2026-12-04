@@ -71,18 +71,7 @@ spack:
 
   concretizer:
     unify: true
-    reuse:
-      from:
-      - type: local
-      - type: external
-    duplicates:
-      max_dupes:
-        genie-xsec: 4
-        genie-phyopt: 4
-        geant4reweight: 4
-        r-m-dd-config: 4
-        systemticstools: 4
-        nusystematics: 4
+    reuse: true
   view: false
   packages:
     all:
@@ -95,8 +84,8 @@ spack:
       - generator=ninja
       - build_type=Release
       - cxxstd=20
-      target:
-      - x86_64_v3
+      require:
+      - any_of: [target=x86_64_v3, target=x86_64]
     gcc:
       require:
       - target=x86_64_v3
