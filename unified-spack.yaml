@@ -70,7 +70,7 @@ spack:
     - snakemake
 
   concretizer:
-    unify: when_possible
+    unify: true
     reuse:
       from:
       - type: local
