@@ -81,6 +81,7 @@ spack:
         'zlib-api:':
         - zlib
       variants:
+      - build_system=cmake
       - generator=ninja
       - build_type=Release
       - cxxstd=20
