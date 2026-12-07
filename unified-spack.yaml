@@ -3,21 +3,21 @@ spack:
     deprecated: true
   include:
 
-  - git: https://github.com/art-framework-suite/art-release-configs
+  - git: https://github.com/gartung/art-release-configs
     branch: main
     paths:
     - included_yaml/packages-art.yaml
     - included_yaml/specs-art.yaml
 
   - git: https://github.com/LArSoft/larsoft-release-configs
-    tag: larsoft-11.00.00
+    tag: larsoft-11.01.00
     paths:
     - included_yaml/larsoft-packages.yaml
     - included_yaml/larsoft-specs.yaml
     - included_yaml/gcc-13-toolchain.yaml
 
   - git: https://github.com/NuSoftHEP/nusofthep-release-configs
-    tag: nusofthep-3.24.00
+    tag: nusofthep-3.24.01
     paths:
     - included_yaml/nusofthep-packages.yaml
     - included_yaml/nusofthep-specs.yaml
@@ -71,18 +71,7 @@ spack:
 
   concretizer:
     unify: true
-    reuse:
-      from:
-      - type: local
-      - type: external
-    duplicates:
-      max_dupes:
-        genie-xsec: 4
-        genie-phyopt: 4
-        geant4reweight: 4
-        r-m-dd-config: 4
-        systemticstools: 4
-        nusystematics: 4
+    reuse: true
   view: false
   packages:
     all:
@@ -95,8 +84,8 @@ spack:
       - generator=ninja
       - build_type=Release
       - cxxstd=20
-      target:
-      - x86_64_v3
+      require:
+      - any_of: [target=x86_64_v3, target=x86_64]
     gcc:
       require:
       - target=x86_64_v3
