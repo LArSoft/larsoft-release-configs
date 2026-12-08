@@ -4,26 +4,26 @@ spack:
   include:
 
   - git: https://github.com/art-framework-suite/art-release-configs
-    tag: art-3.14.04
+    tag: art-3.15.01
     paths:
-    - included_yaml/gcc-12-toolchain.yaml
     - included_yaml/packages-art.yaml
     - included_yaml/specs-art.yaml
 
   - git: https://github.com/LArSoft/larsoft-release-configs
-    tag: larsoft-10.29.00
+    tag: larsoft-11.00.00
     paths:
     - included_yaml/larsoft-packages.yaml
     - included_yaml/larsoft-specs.yaml
+    - included_yaml/gcc-13-toolchain.yaml
 
   - git: https://github.com/NuSoftHEP/nusofthep-release-configs
-    tag: nusofthep-3.22.02
+    tag: nusofthep-3.24.01
     paths:
     - included_yaml/nusofthep-packages.yaml
     - included_yaml/nusofthep-specs.yaml
 
   - git: https://github.com/fnal-fife/fife-release-configs
-    tag: 2.8.0.4
+    branch: main
     paths:
     - included_yaml/fife_packages.yaml
     - included_yaml/fife_specs.yaml
@@ -31,9 +31,9 @@ spack:
   - git: https://github.com/SBNSoftware/sbn-release-configs
     branch: main
     paths:
-    - included_yaml/sbn-packages.yaml
-    - included_yaml/sbnd-packages.yaml
-    - included_yaml/icarus-packages.yaml
+#    - included_yaml/sbn-packages.yaml
+#    - included_yaml/sbnd-packages.yaml
+#    - included_yaml/icarus-packages.yaml
     - included_yaml/sbn-specs.yaml
     - included_yaml/sbnd-specs.yaml
     - included_yaml/icarus-specs.yaml
@@ -41,20 +41,19 @@ spack:
   - git: https://github.com/DUNE/dune-release-configs
     branch: main
     paths:
-    - included_yaml/dune-packages.yaml
+#    - included_yaml/dune-packages.yaml
     - included_yaml/dune-specs.yaml
 
   - git: https://github.com/uboone/uboone-release-configs
     branch: main
     paths:
-    - included_yaml/uboone_packages.yaml
+#    - included_yaml/uboone_packages.yaml
     - included_yaml/uboone_specs.yaml
 
   upstreams:
     cvmfs-larsoft:
-      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
+      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.2.2/opt/spack
 
-# The following definitions should be defined by experiments in exp_packages.yaml and exp_specs.yaml
 # and the git:(repo urls) and tag: or commit: included above.
 #
   specs:
@@ -62,18 +61,17 @@ spack:
     - $specs_nusofthep
     - $specs_larsoft
     - $fife_specs
-    - $specs_dune
-    - $specs_sbn
-    - $specs_sbnd
-    - $specs_icarus
-    - $specs_uboone
+#    - $specs_dune
+#    - $specs_sbn
+#    - $specs_sbnd
+#    - $specs_icarus
+#    - $specs_uboone
     - artdaq-core %build_compiler
-    - larcv2 %build_compiler
-    - larcv %build_compiler
     - nusystematics %build_compiler
     - systematicstools %build_compiler
     - r-m-dd-config
     - py-srproxy
+    - py-scipy
     - geant4reweight
     - snakemake
 
@@ -82,7 +80,7 @@ spack:
     reuse:
       from:
       - type: environment
-        path: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/var/spack/environments/larsoft-v10_29_00-unified-cuda-python-3_11-trimmed-rc2
+        path: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.2.2/var/spack/environments/larsoft-v11_00_00-python-3_11-rc1
   view: false
   packages:
     all:
@@ -94,9 +92,12 @@ spack:
       variants:
       - generator=ninja
       - build_type=Release
-      - cxxstd=17
+      - cxxstd=20
       target:
       - x86_64_v3
+    gcc:
+      require:
+      - target=x86_64_v3
     python:
       require:
       - "@:3.11"
@@ -107,13 +108,6 @@ spack:
       require:
       - build_type=RelWithDebInfo
       - generator=ninja
-      - cxxstd=17
-    grpc:
-      require:
-      - build_type=RelWithDebInfo
-      - generator=ninja
-      - cxxstd=17
-      - "@:1.50.0"
     py-tensorflow:
       require:
       - +cuda
@@ -122,9 +116,10 @@ spack:
       require:
       - +cuda
       - cuda_arch=80
+      - '~distributed'
     r-m-dd-config:
       require:
-      - experiment=dune
+      - experiment=hypot
     root:
       require:
       - +xrootd
@@ -137,6 +132,9 @@ spack:
     trace:
       require:
       - "@:v3_23_00"
+    intel-oneapi-tbb:
+      require:
+      - "@:2023.0.0"
     'duneana:':
       require:
       - "@develop"
