@@ -55,7 +55,7 @@ spack:
     - $specs_nusofthep
     - $specs_larsoft
     - $fife_specs
-    - $specs_dune
+#    - $specs_dune
 #    - $specs_sbn
 #    - $specs_sbnd
 #    - $specs_icarus
