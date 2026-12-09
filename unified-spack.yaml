@@ -4,7 +4,7 @@ spack:
   include:
 
   - git: https://github.com/art-framework-suite/art-release-configs
-    tag: art-3.15.01
+    tag: main
     paths:
     - included_yaml/packages-art.yaml
     - included_yaml/specs-art.yaml
@@ -60,6 +60,7 @@ spack:
 #    - $specs_sbnd
 #    - $specs_icarus
 #    - $specs_uboone
+    - larsoft+tensorflow
     - artdaq-core %build_compiler
     - nusystematics %build_compiler
     - systematicstools %build_compiler
