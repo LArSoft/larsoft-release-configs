@@ -71,10 +71,7 @@ spack:
 
   concretizer:
     unify: true
-    reuse:
-      from:
-      - type: local
-      - type: external
+    reuse: true
     duplicates:
       max_dupes:
         genie-xsec: 4
