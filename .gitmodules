@@ -7,3 +7,6 @@
 [submodule "fife"]
 	path = fife-release-configs
 	url = git@github.com:fnal-fife/fife-release-configs.git
+[submodule "sbn"]
+	path = sbn-release-configs
+	url = git@github.com:gartung/sbn-release-configs.git
