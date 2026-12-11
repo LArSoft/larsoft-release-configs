@@ -1,9 +1,9 @@
 [submodule "art"]
 	path = art-release-configs
-	url = git@github.com:art-framework-suite/art-release-configs.git
+	url = https://github.com/art-framework-suite/art-release-configs.git
 [submodule "nusoft"]
 	path = nusoft-release-configs
-	url = git@github.com:NuSoftHEP/nusofthep-release-configs.git
+	url = https://github.com/NuSoftHEP/nusofthep-release-configs.git
 [submodule "fife"]
 	path = fife-release-configs
-	url = git@github.com:fnal-fife/fife-release-configs.git
+	url = https://github.com/fnal-fife/fife-release-configs.git
