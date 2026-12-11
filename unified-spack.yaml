@@ -46,6 +46,13 @@ spack:
     - geant4reweight
     - snakemake
 
+  upstreams:
+    cvmfs-larsoft:
+      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
+    cvmfs-sbn:
+      install_tree: /cvmfs/sbn.opensciencegrid.org/spack-sbn-v1.1.1/opt/spack
+
+
   concretizer:
     unify: true
     reuse:
