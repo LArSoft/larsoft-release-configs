@@ -14,3 +14,11 @@
 	path = sbn-release-configs
         branch =  main
 	url = https://github.com/SBNSoftware/sbn-release-configs.git
+[submodule "dune"]
+	path = dune-release-configs
+        branch = main
+	url = https://github.com/DUNE/dune-release-configs
+[submodule "uboone"]
+	path = uboone-release-configs
+        branch = main
+	url = https://github.com/uboone/uboone-release-configs
