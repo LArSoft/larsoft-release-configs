@@ -1,7 +1,7 @@
 packages:
   larana:
     require:
-    - '@11.00.00'
+    - '@11.00.02'
   larcore:
     require:
     - '@11.00.00'
@@ -22,43 +22,43 @@ packages:
     - '@11.00.01'
   lareventdisplay:
     require:
-    - '@11.00.00'
+    - '@11.00.02'
   larevt:
     require:
     - '@11.00.01'
   larexamples:
     require:
-    - '@11.00.01'
+    - '@11.00.02'
   larg4:
     require:
     - '@11.01.00'
   larpandora:
     require:
-    - '@11.00.01'
+    - '@11.01.00'
   larpandoracontent:
     require:
-    - '@05.10.01'
+    - '@05.10.02'
   larreco:
     require:
-    - '@11.00.01'
+    - '@11.00.02'
   larrecodnn:
     require:
-    - '@11.00.01'
+    - '@11.00.02'
   larsim:
     require:
-    - '@11.01.00'
+    - '@11.01.01'
   larsimdnn:
     require:
-    - '@11.00.01'
+    - '@11.00.02'
   larsimrad:
     require:
-    - '@11.00.01'
+    - '@11.01.00'
   larsoft:
     require:
-    - '@11.01.00'
+    - '@11.02.00'
   larwirecell:
     require:
-    - '@11.01.00'
+    - '@11.01.01'
   larvecutils:
     require:
     - '@09.04.04'
