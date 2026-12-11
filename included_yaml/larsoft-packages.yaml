@@ -1,67 +1,67 @@
 packages:
   larana:
     require:
-    - '@11.00.00'
+    - '@=10.01.06.02'
   larcore:
     require:
-    - '@11.00.00'
+    - '@=10.00.03'
   larcorealg:
     require:
-    - '@11.00.00'
+    - '@=10.00.03'
   larcoreobj:
     require:
-    - '@11.00.00'
+    - '@=10.00.00'
   lardata:
     require:
-    - '@11.00.01'
+    - '@=10.00.14'
   lardataalg:
     require:
-    - '@11.00.01'
+    - '@=10.01.05'
   lardataobj:
     require:
-    - '@11.00.01'
+    - '@=10.03.02'
   lareventdisplay:
     require:
-    - '@11.00.00'
+    - '@=10.00.33.02'
   larevt:
     require:
-    - '@11.00.01'
+    - '@=10.00.16'
   larexamples:
     require:
-    - '@11.00.01'
+    - '@=10.00.27.02'
   larg4:
     require:
-    - '@11.01.00'
+    - '@=10.01.03'
   larpandora:
     require:
-    - '@11.00.01'
+    - '@=10.01.09.05'
   larpandoracontent:
     require:
-    - '@05.10.01'
+    - '@=04.18.00.02'
   larreco:
     require:
-    - '@11.00.01'
+    - '@=10.03.03.02'
   larrecodnn:
     require:
-    - '@11.00.01'
+    - '@=10.02.03.02'
   larsim:
     require:
-    - '@11.01.00'
+    - '@=10.09.01.02'
   larsimdnn:
     require:
-    - '@11.00.01'
+    - '@=10.01.05.02'
   larsimrad:
     require:
-    - '@11.00.01'
+    - '@=10.00.27.02'
   larsoft:
     require:
-    - '@11.01.00'
+    - '@=10.14.06.02'
   larwirecell:
     require:
-    - '@11.01.00'
+    - '@=10.01.26.03'
   larvecutils:
     require:
-    - '@09.04.04'
+    - '@=09.04.04'
   larfinder:
     require:
     - '@09.00.06'
@@ -71,22 +71,22 @@ packages:
     - '@=5.9.0'
   pandorasdk:
     require:
-    - '@=5.2.0'
+    - '@=4.16.02'
   pandoramonitoring:
     require:
-    - '@=5.2.0'
+    - '@=4.16.02'
   artg4tk:
     require:
-    - '@13.0.1'
+    - '@=12.0.3'
   marley:
     require:
-    - '@2.1.0'
+    - '@=1.2.1'
   wire-cell-toolkit:
     require:
-    - '@0.38.3'
+    - '@0.32.2'
   grpc:
     require:
     - '@:1.50.0'
   ppfx:
     require:
-    - '@02.22'
+    - '@02.20'
