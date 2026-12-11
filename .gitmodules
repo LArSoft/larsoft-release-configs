@@ -1,12 +1,16 @@
 [submodule "art"]
 	path = art-release-configs
+        branch = main
 	url = https://github.com/art-framework-suite/art-release-configs.git
 [submodule "nusoft"]
 	path = nusoft-release-configs
+        branch = nutools-3-21-br
 	url = https://github.com/NuSoftHEP/nusofthep-release-configs.git
 [submodule "fife"]
 	path = fife-release-configs
+        branch = main
 	url = https://github.com/fnal-fife/fife-release-configs.git
 [submodule "sbn"]
 	path = sbn-release-configs
+        branch = main
 	url = https://github.com/SBNSoftware/sbn-release-configs.git
