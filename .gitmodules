@@ -9,4 +9,4 @@
 	url = https://github.com/fnal-fife/fife-release-configs.git
 [submodule "sbn"]
 	path = sbn-release-configs
-	url = https://github.com/SBNSoftware/sbn-release-configs.git
+	url = ./sbn-release-configs
