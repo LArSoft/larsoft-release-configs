@@ -15,7 +15,7 @@ spack:
     - sbn-release-configs/included_yaml/sbnd-specs.yaml
     - sbn-release-configs/included_yaml/icarus-specs.yaml
     - dune-release-configs/included_yaml/dune-specs.yaml
-    - uboone-release-config/included_yaml/icarus-specs.yaml
+    - uboone-release-config/included_yaml/uboone_specs.yaml
 
   specs:
     - $specs_art
