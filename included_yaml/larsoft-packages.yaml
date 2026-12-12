@@ -55,7 +55,7 @@ packages:
     - '@=10.00.27.02'
   larsoft:
     require:
-    - '@=10.14.06.02'
+    - '@=10.14.02.06'
   larwirecell:
     require:
     - '@=10.01.26.03'
