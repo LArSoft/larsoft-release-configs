@@ -2,19 +2,46 @@ spack:
   config:
     deprecated: true
   include:
-    - art-release-configs/included_yaml/packages-art.yaml
-    - art-release-configs/included_yaml/specs-art.yaml
-    - nusoft-release-configs/included_yaml/nusofthep-packages.yaml
-    - nusoft-release-configs/included_yaml/nusofthep-specs.yaml
-    - fife-release-configs/included_yaml/fife_packages.yaml
-    - fife-release-configs/included_yaml/fife_specs.yaml
+#  - git: https://github.com/LArSoft/larsoft-release-configs
+#    tag: larsoft-11.02.00
+#    paths:
     - included_yaml/larsoft-packages.yaml
     - included_yaml/larsoft-specs.yaml
     - included_yaml/gcc-13-toolchain.yaml
+
+#  - git: https://github.com/art-framework-suite/art-release-configs
+#    tag: art-3.15.01
+#    paths:
+    - art-release-configs/included_yaml/packages-art.yaml
+    - art-release-configs/included_yaml/specs-art.yaml
+
+#  - git: https://github.com/NuSoftHEP/nusofthep-release-configs
+#    tag: nusofthep-3.24.01
+#    paths:
+    - nusoft-release-configs/included_yaml/nusofthep-packages.yaml
+    - nusoft-release-configs/included_yaml/nusofthep-specs.yaml
+
+#  - git: https://github.com/fnal-fife/fife-release-configs
+#    branch: main
+#    paths:
+    - fife-release-configs/included_yaml/fife_packages.yaml
+    - fife-release-configs/included_yaml/fife_specs.yaml
+
+#  - git: https://github.com/SBNSoftware/sbn-release-configs
+#    branch: main
+#    paths:
     - sbn-release-configs/included_yaml/sbn-specs.yaml
     - sbn-release-configs/included_yaml/sbnd-specs.yaml
     - sbn-release-configs/included_yaml/icarus-specs.yaml
+
+#  - git: https://github.com/DUNE/dune-release-configs
+#    branch: main
+#    paths:
     - dune-release-configs/included_yaml/dune-specs.yaml
+
+#  - git: https://github.com/uboone/uboone-release-configs
+#    branch: main
+#    paths:
     - uboone-release-configs/included_yaml/uboone_specs.yaml
 
   specs:
