@@ -1,7 +1,9 @@
 spack:
   config:
     deprecated: true
+
   include:
+
 #  - git: https://github.com/LArSoft/larsoft-release-configs
 #    tag: larsoft-11.02.00
 #    paths:
@@ -9,23 +11,28 @@ spack:
     - included_yaml/larsoft-specs.yaml
     - included_yaml/gcc-13-toolchain.yaml
 
-#  - git: https://github.com/art-framework-suite/art-release-configs
-#    tag: art-3.15.01
-#    paths:
-    - art-release-configs/included_yaml/packages-art.yaml
-    - art-release-configs/included_yaml/specs-art.yaml
-
 #  - git: https://github.com/NuSoftHEP/nusofthep-release-configs
 #    tag: nusofthep-3.24.01
 #    paths:
     - nusoft-release-configs/included_yaml/nusofthep-packages.yaml
     - nusoft-release-configs/included_yaml/nusofthep-specs.yaml
 
+#  - git: https://github.com/art-framework-suite/art-release-configs
+#    tag: art-3.15.01
+#    paths:
+    - art-release-configs/included_yaml/packages-art.yaml
+    - art-release-configs/included_yaml/specs-art.yaml
+
 #  - git: https://github.com/fnal-fife/fife-release-configs
 #    branch: main
 #    paths:
     - fife-release-configs/included_yaml/fife_packages.yaml
     - fife-release-configs/included_yaml/fife_specs.yaml
+
+#  - git: https://github.com/DUNE/dune-release-configs
+#    branch: main
+#    paths:
+    - dune-release-configs/included_yaml/dune-specs.yaml
 
 #  - git: https://github.com/SBNSoftware/sbn-release-configs
 #    branch: main
@@ -34,15 +41,14 @@ spack:
     - sbn-release-configs/included_yaml/sbnd-specs.yaml
     - sbn-release-configs/included_yaml/icarus-specs.yaml
 
-#  - git: https://github.com/DUNE/dune-release-configs
-#    branch: main
-#    paths:
-    - dune-release-configs/included_yaml/dune-specs.yaml
-
 #  - git: https://github.com/uboone/uboone-release-configs
 #    branch: main
 #    paths:
     - uboone-release-configs/included_yaml/uboone_specs.yaml
+
+#  upstreams:
+#    cvmfs-larsoft:
+#      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.2.2/opt/spack
 
   specs:
     - $specs_art
@@ -66,7 +72,6 @@ spack:
 
   concretizer:
     unify: true
-    reuse: true
     duplicates:
       max_dupes:
         genie-xsec: 4
@@ -75,6 +80,10 @@ spack:
         r-m-dd-config: 4
         systemticstools: 4
         nusystematics: 4
+    reuse: true
+#      from:
+#      - type: environment
+#        path: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.2.2/var/spack/environments/larsoft-v11_02_00-python-3_11-rc2
 
   view: false
   packages:

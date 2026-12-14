@@ -1,29 +1,30 @@
 spack:
   config:
     deprecated: true
+
   include:
 
-  - git: https://github.com/art-framework-suite/art-release-configs
-    tag: art-3.14.04
-    paths:
-    - included_yaml/gcc-12-toolchain.yaml
-    - included_yaml/packages-art.yaml
-    - included_yaml/specs-art.yaml
-
   - git: https://github.com/LArSoft/larsoft-release-configs
-    tag: larsoft-10.29.00
+    tag: larsoft-11.02.00
     paths:
     - included_yaml/larsoft-packages.yaml
     - included_yaml/larsoft-specs.yaml
+    - included_yaml/gcc-12-toolchain.yaml
 
   - git: https://github.com/NuSoftHEP/nusofthep-release-configs
-    tag: nusofthep-3.22.02
+    tag: nusofthep-3.24.01
     paths:
     - included_yaml/nusofthep-packages.yaml
     - included_yaml/nusofthep-specs.yaml
 
+  - git: https://github.com/art-framework-suite/art-release-configs
+    tag: art-3.15.01
+    paths:
+    - included_yaml/packages-art.yaml
+    - included_yaml/specs-art.yaml
+
   - git: https://github.com/fnal-fife/fife-release-configs
-    tag: 2.8.0.4
+    branch: main
     paths:
     - included_yaml/fife_packages.yaml
     - included_yaml/fife_specs.yaml
@@ -35,13 +36,10 @@ spack:
     - included_yaml/dune-specs.yaml
 
 
-#  upstreams:
-#    cvmfs-larsoft:
-#      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
+  upstreams:
+    cvmfs-larsoft:
+      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.2.2/opt/spack
 
-# The following definitions should be defined by experiments in exp_packages.yaml and exp_specs.yaml
-# and the git:(repo urls) and tag: or commit: included above.
-#
   specs:
     - $fife_specs
     - $specs_dune
@@ -51,7 +49,7 @@ spack:
     reuse:
       from:
       - type: environment
-        path: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/var/spack/environments/larsoft-v10_29_00-unified-cuda-python-3_11-trimmed-rc2
+        path: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.2.2/var/spack/environments/larsoft-v11_02_00-python-3_11-rc2
   view: false
   packages:
     all:
@@ -63,7 +61,7 @@ spack:
       variants:
       - generator=ninja
       - build_type=Release
-      - cxxstd=17
+      - cxxstd=20
       target:
       - x86_64_v3
     python:
