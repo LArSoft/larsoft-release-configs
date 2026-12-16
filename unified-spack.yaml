@@ -13,6 +13,9 @@ spack:
     - included_yaml/gcc-12-toolchain.yaml
     - sbn-release-configs/included_yaml/sbn-specs.yaml
     - sbn-release-configs/included_yaml/sbnd-specs.yaml
+    - sbn-release-configs/included_yaml/icarus-specs.yaml
+    - uboone-release-configs/included_yaml/uboone_specs.yaml
+    - dune-release-configs/included_yaml/dune-specs.yaml
 
 #  - git: https://github.com/DUNE/dune-release-configs
 #    branch: main
@@ -31,11 +34,11 @@ spack:
     - $specs_nusofthep
     - $specs_larsoft
     - $fife_specs
-#    - $specs_dune
+    - $specs_dune
     - $specs_sbn
     - $specs_sbnd
-#    - $specs_icarus
-#    - $specs_uboone
+    - $specs_icarus
+    - $specs_uboone
     - larsoft+tensorflow
     - artdaq-core %build_compiler
     - nusystematics %build_compiler
@@ -46,28 +49,22 @@ spack:
     - geant4reweight
     - snakemake
 
-  upstreams:
-    cvmfs-larsoft:
-      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
-    cvmfs-sbn:
-      install_tree: /cvmfs/sbn.opensciencegrid.org/spack-sbn-v1.1.1/opt/spack
+#  upstreams:
+#    cvmfs-larsoft:
+#      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
+#    cvmfs-sbn:
+#      install_tree: /cvmfs/sbn.opensciencegrid.org/spack-sbn-v1.1.1/opt/spack
 
 
   concretizer:
     unify: true
     reuse:
       from:
-        - type: environment
-          path: /cvmfs/sbn.opensciencegrid.org/spack-sbn-v1.1.1/var/spack/environments/sbncode-v10_26_00-rc2
+      - type: local
+      - type: external
+#      - type: environment
+#        path: /cvmfs/sbn.opensciencegrid.org/spack-sbn-v1.1.1/var/spack/environments/sbncode-v10_26_00-rc2
 
-    duplicates:
-      max_dupes:
-        genie-xsec: 4
-        genie-phyopt: 4
-        geant4reweight: 4
-        r-m-dd-config: 4
-        systemticstools: 4
-        nusystematics: 4
 
   view: false
   packages:

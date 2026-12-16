@@ -4,7 +4,7 @@
 	url = https://github.com/art-framework-suite/art-release-configs.git
 [submodule "nusoft"]
 	path = nusoft-release-configs
-        tag = nusofthep-3.21.00sbn
+        branch = main
 	url = https://github.com/NuSoftHEP/nusofthep-release-configs.git
 [submodule "fife"]
 	path = fife-release-configs
@@ -12,5 +12,13 @@
 	url = https://github.com/fnal-fife/fife-release-configs.git
 [submodule "sbn"]
 	path = sbn-release-configs
-        branch = main
+        tag = nusofthep-3.21.00sbn
 	url = https://github.com/SBNSoftware/sbn-release-configs.git
+[submodule "dune"]
+	path = dune-release-configs
+        branch = main
+	url = https://github.com/DUNE/dune-release-configs
+[submodule "uboone"]
+	path = uboone-release-configs
+        branch = main
+	url = https://github.com/uboone/uboone-release-configs
