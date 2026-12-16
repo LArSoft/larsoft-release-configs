@@ -46,10 +46,10 @@ spack:
 
   concretizer:
     unify: true
-    reuse:
-      from:
-      - type: local
-      - type: external
+#    reuse:
+#      from:
+#      - type: local
+#      - type: external
 #      - type: environment
 #        path: /cvmfs/sbn.opensciencegrid.org/spack-sbn-v1.1.1/var/spack/environments/sbncode-v10_26_00-rc2
 
