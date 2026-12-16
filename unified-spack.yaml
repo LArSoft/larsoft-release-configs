@@ -17,28 +17,16 @@ spack:
     - uboone-release-configs/included_yaml/uboone_specs.yaml
     - dune-release-configs/included_yaml/dune-specs.yaml
 
-#  - git: https://github.com/DUNE/dune-release-configs
-#    branch: main
-#    paths:
-#    - included_yaml/dune-packages.yaml
-#    - included_yaml/dune-specs.yaml
-
-#  - git: https://github.com/uboone/uboone-release-configs
-#    branch: main
-#    paths:
-#    - included_yaml/uboone_packages.yaml
-#    - included_yaml/uboone_specs.yaml
-
   specs:
     - $specs_art
     - $specs_nusofthep
     - $specs_larsoft
     - $fife_specs
-    - $specs_dune
+#    - $specs_dune
     - $specs_sbn
-    - $specs_sbnd
-    - $specs_icarus
-    - $specs_uboone
+#    - $specs_sbnd
+#    - $specs_icarus
+#    - $specs_uboone
     - larsoft+tensorflow
     - artdaq-core %build_compiler
     - nusystematics %build_compiler
