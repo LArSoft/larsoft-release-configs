@@ -3,7 +3,7 @@ spack:
     deprecated: true
   include:
     - art-release-configs/included_yaml/packages-art.yaml
-    - art-release-configs/included_yaml/specs-art.yaml
+#    - art-release-configs/included_yaml/specs-art.yaml
     - nusoft-release-configs/included_yaml/nusofthep-packages.yaml
     - nusoft-release-configs/included_yaml/nusofthep-specs.yaml
     - fife-release-configs/included_yaml/fife_packages.yaml
@@ -16,17 +16,33 @@ spack:
     - sbn-release-configs/included_yaml/icarus-specs.yaml
     - uboone-release-configs/included_yaml/uboone_specs.yaml
     - dune-release-configs/included_yaml/dune-specs.yaml
+  definitions:
+# redefine specs_art to not have cetmodules %build_compiler
+    - specs_art:
+      - art %build_compiler
+      - art-root-io %build_compiler
+      - canvas %build_compiler
+      - canvas-root-io %build_compiler
+      - cetlib %build_compiler
+      - cetlib-except %build_compiler
+      - cetmodules
+      - critic %build_compiler
+      - fhicl-cpp %build_compiler
+      - gallery %build_compiler
+      - hep-concurrency %build_compiler
+      - ifdh-art %build_compiler
+      - messagefacility %build_compiler
 
   specs:
     - $specs_art
     - $specs_nusofthep
     - $specs_larsoft
     - $fife_specs
-#    - $specs_dune
-#    - $specs_sbn
-#    - $specs_sbnd
-#    - $specs_icarus
-#    - $specs_uboone
+    - $specs_dune
+    - $specs_sbn
+    - $specs_sbnd
+    - $specs_icarus
+    - $specs_uboone
     - larsoft+tensorflow
     - artdaq-core %build_compiler
     - nusystematics %build_compiler
@@ -45,11 +61,11 @@ spack:
 
 
   concretizer:
-    unify: when_possible
-#    reuse:
-#      from:
-#      - type: local
-#      - type: external
+    unify: true
+    reuse:
+      from:
+      - type: local
+      - type: external
 #      - type: environment
 #        path: /cvmfs/sbn.opensciencegrid.org/spack-sbn-v1.1.1/var/spack/environments/sbncode-v10_26_00-rc2
 
